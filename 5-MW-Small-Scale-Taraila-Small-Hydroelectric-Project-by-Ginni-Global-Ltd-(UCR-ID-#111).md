@@ -5,6 +5,7 @@ ________________________________
 First Monitoring Period: 04 years 03 months
 11/10/2017 to 31/12/2021 (inclusive of both dates)
 The proposed project activity with title under UCR “5 MW (2 x 2.5 MW) Small Scale Taraila Small Hydroelectric Project by Ginni Global Ltd.”, is a grid connected Hydro Electric Power project located in Chamba district in the state of Himachal Pradesh (India). Taraila Small Hydroelectric Project is a run-of-river project. The estimated annual CO2e emission reductions by the project activity are expected to be 15,768 tCO2e.
+UCR Link: https://www.ucarbonregistry.io/CouRegistry/details?id=dLSwALY9jHZApMZic22xhg%3D%3D
 ___________________________________
 ## This Project Activity Will No Longer Claim CDM Benefits
 
